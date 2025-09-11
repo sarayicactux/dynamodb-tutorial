@@ -3,10 +3,10 @@ import { DynamoDBClient } from "@aws-sdk/client-dynamodb";
 import { DynamoDBDocumentClient } from "@aws-sdk/lib-dynamodb";
 
 const client = new DynamoDBClient({
-  region: "eu-central-1", // هر منطقه‌ای که خواستی
-  endpoint: "http://localhost:8000", // اگر Local داری. روی AWS این خط رو حذف کن
+  region: "eu-central-1",
+  endpoint: "http://localhost:8000",
   credentials: {
-    accessKeyId: "fakeMyKeyId", // فقط برای لوکال
+    accessKeyId: "fakeMyKeyId",
     secretAccessKey: "fakeSecretAccessKey"
   }
 });
